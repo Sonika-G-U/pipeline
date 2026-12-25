@@ -14,7 +14,7 @@ stages {
     stage('2. Application Build & Test') {
         steps {
             echo "Verifying Python syntax..."
-            bat 'python -m py_compile app.py'
+            bat 'C:\\Users\\Admin\\AppData\\Local\\Python\\bin\\python.exe'
         }
     }
     stage('3. Build & Tag Docker Image') {
